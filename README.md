@@ -38,9 +38,9 @@ EOF
 
 | Image | Version |
 |---|---|
-| `docker.io/mariadb` | `13.0.2` |
-| `docker.io/geniusdynamics/press` | `0.3.0` |
-| `docker.io/redis` | `8.10.3-alpine3.23` |
+| `docker.io/mariadb` | `13.1.2` |
+| `docker.io/geniusdynamics/press` | `0.11.0` |
+| `docker.io/redis` | `8.12.2-alpine3.23` |
 
 ## Network and access
 
